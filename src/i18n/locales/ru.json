@@ -1,0 +1,154 @@
+{
+  "app": {
+    "title": "MovieVault",
+    "tagline": "Ваша Личная Коллекция Фильмов"
+  },
+  "nav": {
+    "home": "Главная",
+    "movies": "Фильмы",
+    "favorites": "Избранное",
+    "profile": "Профиль",
+    "login": "Войти",
+    "signup": "Регистрация",
+    "logout": "Выйти"
+  },
+  "home": {
+    "welcome": "Добро пожаловать в MovieVault",
+    "description": "Открывайте, исследуйте и сохраняйте свои любимые фильмы в одном месте. MovieVault помогает отслеживать фильмы, которые вы любите, и открывать новые.",
+    "features": {
+      "title": "Возможности",
+      "search": "Поиск тысяч фильмов",
+      "favorites": "Сохранение избранных фильмов",
+      "offline": "Работает офлайн",
+      "sync": "Синхронизация между устройствами"
+    },
+    "cta": {
+      "browse": "Смотреть Фильмы",
+      "signup": "Начать"
+    },
+    "recentlyViewed": "Недавно Просмотренные"
+  },
+  "auth": {
+    "email": "Эл. почта",
+    "password": "Пароль",
+    "repeatPassword": "Повторите Пароль",
+    "displayName": "Имя (Опционально)",
+    "login": "Войти",
+    "signup": "Зарегистрироваться",
+    "loginTitle": "Вход в MovieVault",
+    "signupTitle": "Создать Аккаунт",
+    "alreadyHaveAccount": "Уже есть аккаунт?",
+    "dontHaveAccount": "Нет аккаунта?",
+    "emailRequired": "Требуется эл. почта",
+    "emailInvalid": "Неверный формат эл. почты",
+    "passwordRequired": "Требуется пароль",
+    "passwordTooShort": "Пароль должен содержать минимум 8 символов",
+    "passwordNoNumber": "Пароль должен содержать минимум 1 цифру",
+    "passwordNoSpecial": "Пароль должен содержать минимум 1 спецсимвол",
+    "passwordsDontMatch": "Пароли не совпадают",
+    "loginSuccess": "Вход выполнен успешно!",
+    "signupSuccess": "Аккаунт успешно создан!",
+    "logoutSuccess": "Выход выполнен успешно",
+    "favoritesMerged": "Ваши {{count}} локальных избранных были объединены с аккаунтом"
+  },
+  "movies": {
+    "search": "Поиск фильмов...",
+    "searchPlaceholder": "Введите название фильма",
+    "filters": "Фильтры",
+    "type": "Тип",
+    "year": "Год",
+    "sort": "Сортировать по",
+    "sortTitle": "Названию",
+    "sortYear": "Году",
+    "sortRating": "Рейтингу",
+    "pageSize": "Показать",
+    "itemsPerPage": "элементов на странице",
+    "results": "Найдено {{count}} результатов",
+    "noResults": "Фильмы не найдены",
+    "loading": "Загрузка фильмов...",
+    "error": "Ошибка загрузки фильмов",
+    "movieType": {
+      "movie": "Фильм",
+      "series": "Сериал",
+      "episode": "Эпизод"
+    }
+  },
+  "movieDetails": {
+    "title": "Название",
+    "year": "Год",
+    "rated": "Рейтинг",
+    "released": "Дата выхода",
+    "runtime": "Длительность",
+    "genre": "Жанр",
+    "director": "Режиссёр",
+    "writer": "Сценарист",
+    "actors": "Актёры",
+    "plot": "Сюжет",
+    "language": "Язык",
+    "country": "Страна",
+    "awards": "Награды",
+    "rating": "Рейтинг IMDb",
+    "metascore": "Metascore",
+    "votes": "Голосов",
+    "loading": "Загрузка информации о фильме...",
+    "error": "Ошибка загрузки информации",
+    "notFound": "Фильм не найден",
+    "backToList": "Назад к Фильмам"
+  },
+  "favorites": {
+    "title": "Мое Избранное",
+    "empty": "У вас пока нет избранных фильмов",
+    "emptyDescription": "Начните исследовать фильмы и сохраняйте избранные!",
+    "add": "Добавить в Избранное",
+    "remove": "Удалить из Избранного",
+    "added": "Добавлено в избранное!",
+    "removed": "Удалено из избранного!"
+  },
+  "profile": {
+    "title": "Мой Профиль",
+    "email": "Эл. почта",
+    "displayName": "Имя",
+    "updateDisplayName": "Обновить Имя",
+    "profilePicture": "Фото Профиля",
+    "uploadPicture": "Загрузить Фото",
+    "uploading": "Загрузка...",
+    "uploadSuccess": "Фото профиля обновлено!",
+    "uploadError": "Не удалось загрузить фото",
+    "chooseFile": "Выбрать Файл",
+    "fileTypeError": "Разрешены только файлы JPG и PNG"
+  },
+  "pagination": {
+    "previous": "Назад",
+    "next": "Вперёд",
+    "page": "Страница {{current}} из {{total}}"
+  },
+  "offline": {
+    "banner": "Вы сейчас офлайн",
+    "title": "Вы Офлайн",
+    "description": "Похоже, вы потеряли интернет-соединение. Не волнуйтесь, вы всё ещё можете просматривать избранное!",
+    "backOnline": "Снова онлайн!"
+  },
+  "errors": {
+    "generic": "Произошла ошибка. Попробуйте снова.",
+    "networkError": "Ошибка сети. Проверьте подключение.",
+    "configMissing": "Отсутствует Конфигурация",
+    "firebaseNotConfigured": "Firebase не настроен. Добавьте данные Firebase в файл .env.",
+    "omdbNotConfigured": "API ключ OMDb не настроен. Добавьте ключ OMDb API в файл .env.",
+    "setupInstructions": "Инструкции по Настройке"
+  },
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "retry": "Повторить",
+    "close": "Закрыть",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "back": "Назад"
+  },
+  "footer": {
+    "copyright": "© 2025 MovieVault. Все права защищены.",
+    "madeWith": "Сделано с"
+  }
+}

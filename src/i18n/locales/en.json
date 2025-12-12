@@ -1,0 +1,154 @@
+{
+  "app": {
+    "title": "MovieVault",
+    "tagline": "Your Personal Movie Collection"
+  },
+  "nav": {
+    "home": "Home",
+    "movies": "Movies",
+    "favorites": "Favorites",
+    "profile": "Profile",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout"
+  },
+  "home": {
+    "welcome": "Welcome to MovieVault",
+    "description": "Discover, explore, and save your favorite movies in one place. MovieVault helps you keep track of movies you love and discover new ones.",
+    "features": {
+      "title": "Features",
+      "search": "Search thousands of movies",
+      "favorites": "Save your favorite movies",
+      "offline": "Works offline",
+      "sync": "Sync across devices"
+    },
+    "cta": {
+      "browse": "Browse Movies",
+      "signup": "Get Started"
+    },
+    "recentlyViewed": "Recently Viewed"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "repeatPassword": "Repeat Password",
+    "displayName": "Display Name (Optional)",
+    "login": "Login",
+    "signup": "Sign Up",
+    "loginTitle": "Login to MovieVault",
+    "signupTitle": "Create Your Account",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email format",
+    "passwordRequired": "Password is required",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "passwordNoNumber": "Password must contain at least 1 number",
+    "passwordNoSpecial": "Password must contain at least 1 special character",
+    "passwordsDontMatch": "Passwords don't match",
+    "loginSuccess": "Login successful!",
+    "signupSuccess": "Account created successfully!",
+    "logoutSuccess": "Logged out successfully",
+    "favoritesMerged": "Your {{count}} local favorites were merged with your account"
+  },
+  "movies": {
+    "search": "Search movies...",
+    "searchPlaceholder": "Enter movie title",
+    "filters": "Filters",
+    "type": "Type",
+    "year": "Year",
+    "sort": "Sort by",
+    "sortTitle": "Title",
+    "sortYear": "Year",
+    "sortRating": "Rating",
+    "pageSize": "Show",
+    "itemsPerPage": "items per page",
+    "results": "{{count}} results found",
+    "noResults": "No movies found",
+    "loading": "Loading movies...",
+    "error": "Error loading movies",
+    "movieType": {
+      "movie": "Movie",
+      "series": "Series",
+      "episode": "Episode"
+    }
+  },
+  "movieDetails": {
+    "title": "Title",
+    "year": "Year",
+    "rated": "Rated",
+    "released": "Released",
+    "runtime": "Runtime",
+    "genre": "Genre",
+    "director": "Director",
+    "writer": "Writer",
+    "actors": "Actors",
+    "plot": "Plot",
+    "language": "Language",
+    "country": "Country",
+    "awards": "Awards",
+    "rating": "IMDb Rating",
+    "metascore": "Metascore",
+    "votes": "Votes",
+    "loading": "Loading movie details...",
+    "error": "Error loading movie details",
+    "notFound": "Movie not found",
+    "backToList": "Back to Movies"
+  },
+  "favorites": {
+    "title": "My Favorites",
+    "empty": "You haven't added any favorites yet",
+    "emptyDescription": "Start exploring movies and save your favorites!",
+    "add": "Add to Favorites",
+    "remove": "Remove from Favorites",
+    "added": "Added to favorites!",
+    "removed": "Removed from favorites!"
+  },
+  "profile": {
+    "title": "My Profile",
+    "email": "Email",
+    "displayName": "Display Name",
+    "updateDisplayName": "Update Name",
+    "profilePicture": "Profile Picture",
+    "uploadPicture": "Upload Picture",
+    "uploading": "Uploading...",
+    "uploadSuccess": "Profile picture updated!",
+    "uploadError": "Failed to upload picture",
+    "chooseFile": "Choose File",
+    "fileTypeError": "Only JPG and PNG files are allowed"
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {{current}} of {{total}}"
+  },
+  "offline": {
+    "banner": "You are currently offline",
+    "title": "You're Offline",
+    "description": "It looks like you've lost your internet connection. Don't worry, you can still browse your favorites!",
+    "backOnline": "Back online!"
+  },
+  "errors": {
+    "generic": "An error occurred. Please try again.",
+    "networkError": "Network error. Please check your connection.",
+    "configMissing": "Configuration Missing",
+    "firebaseNotConfigured": "Firebase is not configured. Please add your Firebase credentials to the .env file.",
+    "omdbNotConfigured": "OMDb API key is not configured. Please add your OMDb API key to the .env file.",
+    "setupInstructions": "Setup Instructions"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back"
+  },
+  "footer": {
+    "copyright": "© 2025 MovieVault. All rights reserved.",
+    "madeWith": "Made with"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "app": {
+    "title": "MovieVault",
+    "tagline": "Сіздің Жеке Фильм Жинағыңыз"
+  },
+  "nav": {
+    "home": "Басты бет",
+    "movies": "Фильмдер",
+    "favorites": "Таңдаулылар",
+    "profile": "Профиль",
+    "login": "Кіру",
+    "signup": "Тіркелу",
+    "logout": "Шығу"
+  },
+  "home": {
+    "welcome": "MovieVault-қа қош келдіңіз",
+    "description": "Сүйікті фильмдеріңізді бір жерде ашыңыз, зерттеңіз және сақтаңыз. MovieVault сіздің ұнатқан фильмдеріңізді бақылауға және жаңаларын табуға көмектеседі.",
+    "features": {
+      "title": "Мүмкіндіктер",
+      "search": "Мыңдаған фильмдерді іздеу",
+      "favorites": "Таңдаулы фильмдерді сақтау",
+      "offline": "Офлайн жұмыс істейді",
+      "sync": "Құрылғылар арасында синхрондау"
+    },
+    "cta": {
+      "browse": "Фильмдерді Қарау",
+      "signup": "Бастау"
+    },
+    "recentlyViewed": "Жуырда Қаралған"
+  },
+  "auth": {
+    "email": "Эл. пошта",
+    "password": "Құпия сөз",
+    "repeatPassword": "Құпия сөзді қайталаңыз",
+    "displayName": "Аты (Қосымша)",
+    "login": "Кіру",
+    "signup": "Тіркелу",
+    "loginTitle": "MovieVault-қа кіру",
+    "signupTitle": "Аккаунт жасау",
+    "alreadyHaveAccount": "Аккаунт бар ма?",
+    "dontHaveAccount": "Аккаунт жоқ па?",
+    "emailRequired": "Эл. пошта қажет",
+    "emailInvalid": "Эл. пошта форматы дұрыс емес",
+    "passwordRequired": "Құпия сөз қажет",
+    "passwordTooShort": "Құпия сөз кемінде 8 таңбадан тұруы керек",
+    "passwordNoNumber": "Құпия сөзде кемінде 1 сан болуы керек",
+    "passwordNoSpecial": "Құпия сөзде кемінде 1 арнайы таңба болуы керек",
+    "passwordsDontMatch": "Құпия сөздер сәйкес емес",
+    "loginSuccess": "Кіру сәтті аяқталды!",
+    "signupSuccess": "Аккаунт сәтті жасалды!",
+    "logoutSuccess": "Шығу сәтті аяқталды",
+    "favoritesMerged": "Сіздің {{count}} жергілікті таңдаулыларыңыз аккаунтпен біріктірілді"
+  },
+  "movies": {
+    "search": "Фильмдерді іздеу...",
+    "searchPlaceholder": "Фильм атауын енгізіңіз",
+    "filters": "Сүзгілер",
+    "type": "Түрі",
+    "year": "Жыл",
+    "sort": "Сұрыптау",
+    "sortTitle": "Атау бойынша",
+    "sortYear": "Жыл бойынша",
+    "sortRating": "Рейтинг бойынша",
+    "pageSize": "Көрсету",
+    "itemsPerPage": "бір беттегі элементтер",
+    "results": "{{count}} нәтиже табылды",
+    "noResults": "Фильмдер табылмады",
+    "loading": "Фильмдер жүктелуде...",
+    "error": "Фильмдерді жүктеу қатесі",
+    "movieType": {
+      "movie": "Фильм",
+      "series": "Сериал",
+      "episode": "Эпизод"
+    }
+  },
+  "movieDetails": {
+    "title": "Атауы",
+    "year": "Жыл",
+    "rated": "Рейтинг",
+    "released": "Шығарылған күні",
+    "runtime": "Ұзақтығы",
+    "genre": "Жанр",
+    "director": "Режиссер",
+    "writer": "Сценарист",
+    "actors": "Актерлер",
+    "plot": "Сюжет",
+    "language": "Тіл",
+    "country": "Ел",
+    "awards": "Марапаттар",
+    "rating": "IMDb Рейтингі",
+    "metascore": "Metascore",
+    "votes": "Дауыстар",
+    "loading": "Фильм туралы ақпарат жүктелуде...",
+    "error": "Ақпаратты жүктеу қатесі",
+    "notFound": "Фильм табылмады",
+    "backToList": "Фильмдерге оралу"
+  },
+  "favorites": {
+    "title": "Менің Таңдаулыларым",
+    "empty": "Сізде әлі таңдаулы фильмдер жоқ",
+    "emptyDescription": "Фильмдерді зерттеп, таңдаулыларды сақтауды бастаңыз!",
+    "add": "Таңдаулыларға қосу",
+    "remove": "Таңдаулылардан алып тастау",
+    "added": "Таңдаулыларға қосылды!",
+    "removed": "Таңдаулылардан алынды!"
+  },
+  "profile": {
+    "title": "Менің Профилім",
+    "email": "Эл. пошта",
+    "displayName": "Аты",
+    "updateDisplayName": "Атын жаңарту",
+    "profilePicture": "Профиль суреті",
+    "uploadPicture": "Сурет жүктеу",
+    "uploading": "Жүктелуде...",
+    "uploadSuccess": "Профиль суреті жаңартылды!",
+    "uploadError": "Суретті жүктеу сәтсіз аяқталды",
+    "chooseFile": "Файл таңдау",
+    "fileTypeError": "Тек JPG және PNG файлдарына рұқсат етіледі"
+  },
+  "pagination": {
+    "previous": "Артқа",
+    "next": "Алға",
+    "page": "{{current}} бет {{total}}-ден"
+  },
+  "offline": {
+    "banner": "Сіз қазір офлайнсыз",
+    "title": "Сіз Офлайнсыз",
+    "description": "Интернет байланысын жоғалтқан сияқтысыз. Алаңдамаңыз, таңдаулыларды әлі де қарай аласыз!",
+    "backOnline": "Қайта онлайн!"
+  },
+  "errors": {
+    "generic": "Қате орын алды. Қайталап көріңіз.",
+    "networkError": "Желі қатесі. Байланысты тексеріңіз.",
+    "configMissing": "Конфигурация жоқ",
+    "firebaseNotConfigured": "Firebase конфигурацияланбаған. .env файлына Firebase деректерін қосыңыз.",
+    "omdbNotConfigured": "OMDb API кілті конфигурацияланбаған. .env файлына OMDb API кілтін қосыңыз.",
+    "setupInstructions": "Орнату нұсқаулары"
+  },
+  "common": {
+    "loading": "Жүктелуде...",
+    "error": "Қате",
+    "retry": "Қайталау",
+    "close": "Жабу",
+    "save": "Сақтау",
+    "cancel": "Болдырмау",
+    "delete": "Жою",
+    "edit": "Өңдеу",
+    "back": "Артқа"
+  },
+  "footer": {
+    "copyright": "© 2025 MovieVault. Барлық құқықтар қорғалған.",
+    "madeWith": "Жасалған"
+  }
+}
